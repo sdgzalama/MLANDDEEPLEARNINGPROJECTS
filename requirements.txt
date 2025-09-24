@@ -1,0 +1,44 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+
+# Visualization
+matplotlib
+seaborn
+plotly
+bokeh
+altair
+
+
+
+# Computer Vision
+opencv-python
+pillow
+scikit-image
+
+# Big Data / Distributed
+dask
+pyspark
+
+# Data Collection
+requests
+beautifulsoup4
+lxml
+scrapy
+
+# Utilities
+tqdm
+joblib
+pydantic
+hydra-core
+
+# Jupyter / Notebooks
+jupyter
+jupyterlab
+ipykernel
+notebook
+nbconvert
+ipywidgets
